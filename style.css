@@ -1,0 +1,351 @@
+/* ========================================================================== */
+/* RESET DEFAULT MARGIN + PADDIING */
+/* ========================================================================== */
+* {
+  padding: 0;
+  margin: 0;
+  transition: 0.2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* h1,
+h2,
+h3,
+p,
+a,
+figcaption {
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+/* h2,
+h3 {
+  margin-bottom: 15px;
+} */
+
+/* ========================================================================== */
+/* CLASS STYLE */
+/* ========================================================================== */
+
+/* .style-window {
+  margin: 0 15px 25px 400px;
+} */
+
+/* .style-text {
+  font-size: 18px;
+  line-height: 30px;
+} */
+
+/* .style-textcolor {
+  color: #3c6364;
+  font-size: 18px;
+  line-height: 30px;
+} */
+
+/* .style-p {
+  text-indent: 20px;
+} */
+
+/* ========================================================================== */
+/* PAGE */
+/* ========================================================================== */
+
+main {
+  /* padding: 5px 0 5px 0; */
+  margin: auto;
+  background-color: rgb(253, 137, 137);
+  width: 1440px;
+  max-width: 1920px;
+}
+
+body {
+  background-color: #3c6364;
+  max-width: 1920px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* TITRE */
+/* -------------------------------------------------------------------------- */
+/* 
+#titre {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+} */
+
+header h1 {
+  /* font-size: 40px;
+  color: #e3e7e7;
+  padding: 15px 15px 0 15px;
+  margin-left: 400px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap; */
+  background-color: #865da9;
+}
+
+/* #titre #line {
+  display: flex;
+  max-width: 865px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  margin-left: 410px;
+  border-radius: 10px;
+} */
+
+/* -------------------------------------------------------------------------- */
+/* INTRO */
+/* -------------------------------------------------------------------------- */
+
+/* #intro h2 {
+  margin-bottom: 20px;
+} */
+
+#intro {
+  /* padding: 15px;
+
+  max-width: 1440px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap; */
+
+  background-color: #04887b;
+}
+
+#intro #artI {
+  background-color: rgb(76, 134, 163);
+  /* padding: 25px;
+
+  border-radius: 10px;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap; */
+}
+
+#intro #imgintro {
+  /* border-radius: 10px; */
+  width: 250px;
+}
+
+#intro #figintro {
+  padding: 0 15px;
+}
+/* 
+#intro #figcapintro {
+  color: #fff;
+  margin: -25px 3px 0 0;
+  padding: 2px;
+
+  text-align: right;
+} */
+
+/* -------------------------------------------------------------------------- */
+/* NAVIGATION */
+/* -------------------------------------------------------------------------- */
+
+header {
+  /* display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between; */
+  background-color: #8b752b;
+}
+
+nav {
+  background-color: #d9d9d9;
+
+  /* margin: 10px 0 0 10px;
+  padding: 30px;
+
+  border-radius: 10px;
+  width: 310px;
+  position: fixed;
+
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-between; */
+}
+
+/* nav p {
+  margin-bottom: 10px;
+  font-size: 23px;
+  color: #3c6364;
+} */
+
+/* nav a {
+  color: #3c6364;
+  text-decoration: none;
+} */
+
+/* #ol2 {
+  margin-left: 20px;
+} */
+
+li {
+  list-style-type: disc;
+  margin-left: 40px;
+  color: #3c6364;
+}
+
+/* #ol1,
+#ol2,
+li {
+  padding: 6px 3px;
+} */
+/* -------------------------------------------------------------------------- */
+/* BACK */
+/* -------------------------------------------------------------------------- */
+
+/* #back {
+  margin-left: 210px;
+  position: sticky;
+  top: 400px;
+} */
+
+/* #back a {
+  color: white;
+  text-decoration: none;
+} */
+
+/* ========================================================================== */
+/* SECTION ENROULER LE FIT */
+/* ========================================================================== */
+
+/* #yoyu {
+  padding: 15px;
+
+  max-width: 1440px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+} */
+
+#artyoyu {
+  background-color: rgb(173, 49, 185);
+  /* padding: 25px;
+
+  border-radius: 10px;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap; */
+}
+
+#imgtimee {
+  width: 250px;
+  /* border-radius: 10px; */
+  background-color: rgb(254, 254, 254);
+
+  /* margin-right: 15px; */
+}
+/* 
+#figcaptimee {
+  margin-top: -30px;
+  text-align: center;
+  color: white;
+} */
+
+/* ========================================================================== */
+/* SECTION YARN-OVER + YARN-UNDER */
+/* ========================================================================== */
+
+/* #yuyo {
+  max-width: 1025px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+} */
+/* #yu,
+#yo {
+  max-width: 1440px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+} */
+
+#artyu,
+#artyo {
+  background-color: rgba(254, 254, 254, 40%);
+
+  /* margin: 15px 15px 10px 15px;
+  padding: 25px;
+
+  border-radius: 10px;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap; */
+}
+
+#imgyu,
+#imgyo {
+  /* border-radius: 10px; */
+  width: 482.5px;
+}
+
+/* #figyu figcaption,
+#figyo figcaption {
+  text-align: center;
+  margin: -50px 0 45px 0;
+  font-size: 20px;
+} */
+
+/* ========================================================================== */
+/* SECTION AMIGURUMI */
+/* ========================================================================== */
+
+/* #amigurumi {
+  padding: 15px;
+  max-width: 1440px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+} */
+
+#artami {
+  background-color: rgba(254, 254, 254, 40%);
+  /* padding: 25px;
+
+  border-radius: 10px;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap; */
+}
+
+#imgami {
+  /* border-radius: 10px; */
+  width: 270px;
+  /* margin-left: 20px; */
+}
+
+/* #figcapami {
+  margin: -40px 0 10px 0;
+  padding: 2px;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+} */
+
+/* ========================================================================== */
+/* FOOTER */
+/* ========================================================================== */
+footer {
+  background-color: #d9d9d9;
+  /* padding: 20px 20px 10px 20px; */
+  /* border-radius: 10px; */
+}
+
+/* footer p,
+footer a {
+  color: #3c6364;
+  text-align: center;
+  line-height: 25px;
+} */
+
+/* footer a {
+  display: flex;
+  flex-direction: column;
+} */
