@@ -8,6 +8,21 @@
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/* ========================================================================== */
+/* 
+- FORMULLAIRE: payment info    
+(Name
+Email
+Adress
+Card number
+Expiration
+CVC)
+
+
+- TABLEAU: Nom du crochet    grandeur     prix
+  */
+/* ========================================================================== */
+
 /* h1,
 h2,
 h3,
@@ -328,6 +343,28 @@ li {
   color: white;
   font-size: 20px;
 } */
+/* ========================================================================== */
+/*  */
+/* ========================================================================== */
+
+table{
+  background-color: #928de5;
+}
+thead{
+  background-color: #83de4682;
+}
+tbody{
+background-color: #32cdb36c;
+}
+tfoot{
+  background-color: #cf15152d;
+}
+
+fieldset{
+  background-color: #43caa1;
+}
+
+
 
 /* ========================================================================== */
 /* FOOTER */
