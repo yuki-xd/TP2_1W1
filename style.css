@@ -247,13 +247,11 @@ li {
   flex-wrap: nowrap; */
 }
 
-#imgtimee {
-  width: 250px;
-  /* border-radius: 10px; */
+/* #imgtimee {
+  width: 200px;
   background-color: rgb(254, 254, 254);
 
-  /* margin-right: 15px; */
-}
+} */
 /* 
 #figcaptimee {
   margin-top: -30px;
@@ -344,25 +342,57 @@ li {
   font-size: 20px;
 } */
 /* ========================================================================== */
-/*  */
+
+#timee {
+  width: 400px;
+  background-color: rgb(254, 254, 254);
+}
+
 /* ========================================================================== */
 
-table{
+table {
   background-color: #928de5;
+  /* padding: 10px; */
+  width: 80%;
+  margin: 10px auto;
 }
-thead{
+thead {
   background-color: #83de4682;
 }
-tbody{
-background-color: #32cdb36c;
+tbody tr:nth-of-type(1) td:nth-of-type(1),
+tr:nth-of-type(2) td:nth-of-type(1) {
+  background-color: #fef9f5;
+  color: #a38111;
+  font-weight: bold;
+  text-align: center;
+  /* padding: 40px 0; */
 }
-tfoot{
+thead td {
+  background-color: #39729a;
+  font-weight: bolder;
+  padding: 10px 0;
+  padding-left: 20px;
+  color: #ffffff;
+}
+
+tbody td {
+  background-color: #32cdb36c;
+  padding: 15px 20px;
+}
+/* tbody tr {
+  padding: 20px;
+  background-color: #d5c69c;
+} */
+tfoot {
   background-color: #cf15152d;
 }
 
-fieldset{
+fieldset {
   background-color: #43caa1;
 }
+/* ========================================================================== */
+/* IMAGES */
+/* ========================================================================== */
 
 
 
