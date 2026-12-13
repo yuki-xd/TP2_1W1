@@ -67,13 +67,13 @@ h3 {
 main {
   /* padding: 5px 0 5px 0; */
   margin: auto;
-  background-color: rgb(253, 137, 137);
+  background-color: #bfe0ed;
+
   width: 1440px;
   max-width: 1920px;
 }
 
 body {
-  background-color: #3c6364;
   max-width: 1920px;
 }
 
@@ -137,10 +137,14 @@ header h1 {
   flex-wrap: nowrap; */
 }
 #images {
-  background-color: #2d9f83;
+  background-color: #2d889f;
   display: flex;
   justify-content: space-between;
   padding: 100px 100px;
+  color:white;
+}
+#images figcaption{
+margin-top: 10px;
 }
 #intro #imgintro {
   /* border-radius: 10px; */
@@ -359,14 +363,14 @@ li {
 /* ========================================================================== */
 
 table {
-  background-color: #928de5;
+  background-color: #03384f;
   /* padding: 10px 0; */
   width: 80%;
   margin: 50px auto;
 }
-thead {
+/* thead {
   background-color: #83de4682;
-}
+} */
 tbody tr:nth-of-type(1) td:nth-of-type(1),
 tr:nth-of-type(2) td:nth-of-type(1) {
   background-color: #39729a;
@@ -385,8 +389,9 @@ thead td {
   color: #ffffff;
 }
 
+
 tbody td {
-  background-color: #32cdb36c;
+  background-color: #69a8d0;
   padding: 15px 20px;
 }
 /* tbody tr {
@@ -399,6 +404,58 @@ tfoot {
   text-align: right;
   
 }
+tfoot td{
+  padding: 10px;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #6666d6;
+  border-radius: 4px;
+  font-size: 16px;
+  /* font-family: inherit; */
+  /* background-color: #ecececfb; */
+  margin: 0 auto;
+}
+
+tbody tr:hover {
+  background-color: #0815c9;
+}
+
+
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #00556d;
+  box-shadow: 0 0 5px rgba(0, 140, 179, 0.2);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1e3d8c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0 auto;
+  display: block;
+}
+
+button:hover {
+  background-color: rgb(15, 26, 54);
+}
+
+
+
+
+
 
 fieldset {
   background-color: #43caa1;
@@ -443,6 +500,7 @@ label {
   /* width: 60%; */
   /* background-color: #b99cff; */
 }
+
 /* ========================================================================== */
 /* IMAGES */
 /* ========================================================================== */
