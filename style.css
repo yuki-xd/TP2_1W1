@@ -136,14 +136,28 @@ header h1 {
   flex-direction: column;
   flex-wrap: nowrap; */
 }
-
+#images{
+  background-color: #2d9f83;
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 100px;
+}
 #intro #imgintro {
   /* border-radius: 10px; */
   width: 250px;
 }
 
-#intro #figintro {
+/* #figintro {
   padding: 0 15px;
+} */
+#imgintro {
+  width: 400px;
+}
+
+#imgami {
+  /* border-radius: 10px; */
+  width: 300px;
+  /* margin-left: 20px; */
 }
 /* 
 #intro #figcapintro {
@@ -328,11 +342,7 @@ li {
   flex-wrap: nowrap; */
 }
 
-#imgami {
-  /* border-radius: 10px; */
-  width: 270px;
-  /* margin-left: 20px; */
-}
+
 
 /* #figcapami {
   margin: -40px 0 10px 0;
@@ -352,9 +362,9 @@ li {
 
 table {
   background-color: #928de5;
-  /* padding: 10px; */
+  /* padding: 10px 0; */
   width: 80%;
-  margin: 10px auto;
+  margin: 50px auto;
 }
 thead {
   background-color: #83de4682;
@@ -391,6 +401,11 @@ tfoot {
 
 fieldset {
   background-color: #43caa1;
+  /* margin: 50px 0; */
+    width: fit-content;
+  /* box-sizing: border-box; */
+  border: 2px solid #2d64e5;
+  margin: 40px auto;
 }
 /* ========================================================================== */
 /* IMAGES */
