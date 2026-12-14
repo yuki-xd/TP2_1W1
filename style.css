@@ -164,7 +164,7 @@ li {
     "images images images"
     "footer footer footer";
 
-  /* gap: 15px; */
+  gap: 15px;
   margin: 0 auto;
 }
 header {
@@ -210,6 +210,7 @@ header a:hover ion-icon {
   flex-direction: column;
   align-items: center;
   justify-content: space-evenly;
+  /* border-radius: 50px 0; */
 }
 
 #yu {
@@ -229,17 +230,21 @@ header a:hover ion-icon {
   background-color: var(--bg-color-1);
   border-radius: 50px;
   overflow: hidden;
-  margin-top: auto;
+  /* margin-top: auto; */
 }
 #amigurumi {
   grid-area: amigurumi;
 }
 #divami {
-  padding: 30px 20px 30px 30px;
+  padding: 20px 20px 10px 30px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-evenly;
+  max-height: 300px;
+}
+#amigurumi p{
+font-size: 0.95rem;
 }
 #info {
   grid-area: info;
