@@ -5,7 +5,18 @@
   padding: 0;
   margin: 0;
   transition: 0.2s;
+}
+:root {
+  --bg-color-1: #d8ecf4;
+  --bg-color-2: #bfe0ed;
+  --bg-color-3: #69a8d0;
+  --bg-color-4: #276a94;
+  --bg-color-5: #1a4660;
+}
+html {
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  color: var(--bg-color-5);
 }
 
 /* ========================================================================== */
@@ -15,35 +26,35 @@
 main {
   /* padding: 5px 0 5px 0; */
   margin: auto;
-  background-color: #bfe0ed;
-
+  background-color: var(--bg-color-2);
+  max-width: 1920px;
   width: 80%;
 }
-
-/* -------------------------------------------------------------------------- */
-/* TITRE */
-/* -------------------------------------------------------------------------- */
-
+h2{
+  margin-bottom: 15px;
+}
 /* -------------------------------------------------------------------------- */
 /* INTRO */
 /* -------------------------------------------------------------------------- */
 
 #intro {
-  background-color: #04887b;
+  /* background-color: #04887b; */
+  padding: 20px;
+  margin: 0 200px;
 }
 
-#intro #artI {
-  background-color: rgb(76, 134, 163);
-  /* padding: 25px;
-
+#intro #divI {
+  /* background-color: rgb(76, 134, 163); */
+  padding: 25px;
   border-radius: 10px;
+  /* 
   max-width: 760px;
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap; */
 }
 #images {
-  background-color: #2d889f;
+  background-color: var(--bg-color-4);
   display: flex;
   justify-content: space-between;
   padding: 100px 100px;
@@ -80,16 +91,17 @@ li {
 /* SECTION ENROULER LE FIT */
 /* ========================================================================== */
 
-#artyoyu {
-  background-color: rgb(173, 49, 185);
+#divyoyu {
+  background-color: var(--bg-color-4);
+  color: var(--bg-color-1);
 }
 
 /* ========================================================================== */
 /* SECTION YARN-OVER + YARN-UNDER */
 /* ========================================================================== */
 
-#artyu,
-#artyo {
+#divyu,
+#divyo {
   /* border-radius: 30px; */
   padding: 20px;
   box-sizing: border-box;
@@ -113,7 +125,7 @@ li {
 /* SECTION AMIGURUMI */
 /* ========================================================================== */
 
-#artami {
+#divami {
   background-color: rgba(254, 254, 254, 40%);
 }
 
@@ -139,16 +151,16 @@ li {
   width: 90%;
   /* background-color: #ea35ea; */
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 3fr 1fr 2fr;
   grid-template-rows: auto auto auto auto auto auto auto auto auto;
   grid-template-areas:
-    "header header"
-    "intro intro"
-    "yu artyoyu"
-    "yo amigurumi"
-    "info info"
-    "images images"
-    "footer footer";
+    "header header header"
+    "intro intro intro"
+    "yu divyoyu divyoyu"
+    "yo amigurumi amigurumi"
+    "table table post"
+    "images images images"
+    "footer footer footer";
 
   /* gap: 15px; */
   margin: 0 auto;
@@ -189,8 +201,8 @@ header a:hover ion-icon {
   grid-area: intro;
 }
 
-#artyoyu {
-  grid-area: artyoyu;
+#divyoyu {
+  grid-area: divyoyu;
 }
 
 #yu {
@@ -198,7 +210,7 @@ header a:hover ion-icon {
   display: flex;
   flex-direction: row;
   box-sizing: border-box;
-  background-color: #d8ecf4;
+  background-color: var(--bg-color-1);
   border-radius: 50px;
   overflow: hidden;
 }
@@ -207,7 +219,7 @@ header a:hover ion-icon {
   display: flex;
   flex-direction: row-reverse;
   box-sizing: border-box;
-  background-color: #d8ecf4;
+  background-color: var(--bg-color-1);
   border-radius: 50px;
   overflow: hidden;
 }
@@ -217,50 +229,48 @@ header a:hover ion-icon {
 #info {
   grid-area: info;
 }
+#post {
+  grid-area: post;
+}
 #images {
   grid-area: images;
 }
-footer {
-  grid-area: footer;
-}
+
 /* ========================================================================== */
 
 table {
-  background-color: #03384f;
+  grid-area: table;
+  background-color: var(--bg-color-5);
   /* padding: 10px 0; */
-  width: 50%;
+  width: 90%;
   margin: 50px auto;
   border-radius: 5px;
 }
 table caption {
-  font-size: x-large;
+  font-size: 1.5rem;
   font-weight: bold;
-  color: #19419d;
 }
-/* thead {
-  background-color: #83de4682;
-} */
+
 tbody tr:nth-of-type(1) td:nth-of-type(1),
 tr:nth-of-type(2) td:nth-of-type(1) {
-  background-color: #39729a;
+  background-color: var(--bg-color-4);
 
-  color: #ffffff;
+  color: var(--bg-color-1);
   font-weight: bold;
   text-align: center;
   /* padding: 40px 0; */
 }
 thead td {
-  background-color: #276a94;
-
   font-weight: bolder;
   padding: 5px 0;
   padding-left: 20px;
-  color: #ffffff;
+  color: var(--bg-color-1);
   border-radius: 5px;
 }
 
 tbody td {
-  background-color: #69a8d0;
+  background-color: var(--bg-color-3);
+  color: var(--bg-color-5);
   padding: 5px 20px;
   border-radius: 5px;
 }
@@ -270,23 +280,23 @@ tbody td {
   background-color: #d5c69c;
   } */
 tfoot {
-  background-color: #276a94;
-  color: white;
+  color: var(--bg-color-1);
   text-align: right;
+  font-style: italic;
 }
 tfoot td {
-  padding: 2px 10px;
+  padding: 5px 10px;
 }
 input,
 select,
 textarea {
   width: 100%;
   padding: 5px;
-  border: 1px solid #6666d6;
+  border: 1px solid var(--bg-color-3);
   border-radius: 4px;
   font-size: 16px;
   /* font-family: inherit; */
-  /* background-color: #ecececfb; */
+  background-color: var(--bg-color-1);
   margin: 0 auto;
   box-sizing: border-box;
 }
@@ -295,15 +305,16 @@ input:focus,
 select:focus,
 textarea:focus {
   outline: none;
-  border-color: #00556d;
-  box-shadow: 0 0 5px rgba(0, 140, 179, 0.2);
+  border-color: var(--bg-color-4);
+  box-shadow: 0 0 5px var(--bg-color-3);
+  background-color: var(--bg-color-2);
 }
 
-button {
+#button {
   width: 100%;
-  padding: 12px;
-  background-color: #1e3d8c;
-  color: white;
+  padding: 10px;
+  background-color: var(--bg-color-5);
+  color: var(--bg-color-1);
   border: none;
   border-radius: 4px;
   font-size: 20px;
@@ -313,16 +324,16 @@ button {
   display: block;
 }
 
-button:hover {
-  background-color: rgb(15, 26, 54);
+#button:hover {
+  background-color: var(--bg-color-4);
 }
 
 form {
   /* background-color: #ffffff; */
   /* margin: 50px 0; */
   width: fit-content;
-  border: 2px solid #2d64e5;
-  margin: 40px auto;
+  border: 2px solid var(--bg-color-5);
+  margin: 40px 40px 40px auto;
   border-radius: 20px;
 }
 .formulaire-conf {
@@ -333,16 +344,16 @@ form {
   /* border-radius: 3px; */
 }
 
-.formulaire-conf h3 {
+.formulaire-conf h2 {
   margin: 10px;
-  color: #19419d;
+  color: var(--bg-color-5);
   text-align: center;
   /* width: 60%; */
-  font-size: xx-large;
+  font-size: 1.5rem;
   /* font-weight: bolder; */
 }
 .formulaire-conf p {
-  font-size: large;
+  font-size: 1rem;
   margin-bottom: 20px;
 }
 .champ {
@@ -356,7 +367,7 @@ label {
   /* display: block; */
   /* margin-bottom: 6px; */
   font-weight: bolder;
-  color: #0a2251;
+  color: var(--bg-color-5);
   /* width: 60%; */
   /* background-color: #b99cff; */
 }
@@ -369,7 +380,8 @@ label {
 /* FOOTER */
 /* ========================================================================== */
 footer {
-  background-color: #164bc7;
+  grid-area: footer;
+  background-color: var(--bg-color-5);
   padding: 20px 20px 10px 20px;
   /* border-radius: 10px; */
 }
@@ -377,7 +389,7 @@ footer {
 footer p,
 footer a {
   /* color: #61aecd; */
-  color: rgb(202, 214, 251);
+  color: var(--bg-color-1);
   text-align: center;
   line-height: 25px;
 }
