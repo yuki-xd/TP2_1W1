@@ -69,13 +69,10 @@ main {
   margin: auto;
   background-color: #bfe0ed;
 
-  width: 1440px;
-  max-width: 1920px;
+  width: 80% ;
 }
 
-body {
-  max-width: 1920px;
-}
+
 
 /* -------------------------------------------------------------------------- */
 /* TITRE */
@@ -141,10 +138,10 @@ header h1 {
   display: flex;
   justify-content: space-between;
   padding: 100px 100px;
-  color:white;
+  color: white;
 }
-#images figcaption{
-margin-top: 10px;
+#images figcaption {
+  margin-top: 10px;
 }
 #intro #imgintro {
   /* border-radius: 10px; */
@@ -361,12 +358,82 @@ li {
 }
 
 /* ========================================================================== */
+/* ========================================================================== */
+#info {
+  /* background-color: #bd4040; */
+  display: flex;
+}
+
+/* ========================================================================== */
+/* IDK */
+/* ========================================================================== */
+
+#cont-grid {
+  width: 90%;
+  /* background-color: #ea35ea; */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto auto auto auto auto auto auto;
+  grid-template-areas:
+    "titre titre"
+    "menu menu"
+    "intro intro"
+    "artyoyu artyoyu"
+    "yu yo"
+    "amigurumi amigurumi"
+    "info info"
+    "images images"
+    "footer footer";
+
+  /* gap: 15px; */
+  margin: 0 auto;
+}
+#titre {
+  grid-area: titre;
+  /* background-color: #be4b4b; */
+}
+#menu {
+  grid-area: menu;
+}
+#intro {
+  grid-area: intro;
+}
+#artyoyu {
+  grid-area: artyoyu;
+}
+#yu {
+  grid-area: yu;
+  background-color: #227517;
+}
+#yo {
+  grid-area: yo;
+  background-color: #b44693;
+}
+#amigurumi {
+  grid-area: amigurumi;
+}
+#info {
+  grid-area: info;
+}
+#images {
+  grid-area: images;
+}
+footer {
+  grid-area: footer;
+}
+/* ========================================================================== */
 
 table {
   background-color: #03384f;
   /* padding: 10px 0; */
-  width: 80%;
+  width: 50%;
   margin: 50px auto;
+  border-radius: 5px;
+}
+table caption {
+  font-size: x-large;
+  font-weight: bold;
+  color: #19419d;
 }
 /* thead {
   background-color: #83de4682;
@@ -384,47 +451,43 @@ thead td {
   background-color: #276a94;
 
   font-weight: bolder;
-  padding: 10px 0;
+  padding: 5px 0;
   padding-left: 20px;
   color: #ffffff;
+  border-radius: 5px;
 }
-
 
 tbody td {
   background-color: #69a8d0;
-  padding: 15px 20px;
+  padding: 5px 20px;
+  border-radius: 5px;
 }
+
 /* tbody tr {
   padding: 20px;
   background-color: #d5c69c;
-} */
+  } */
 tfoot {
   background-color: #276a94;
   color: white;
   text-align: right;
-  
 }
-tfoot td{
-  padding: 10px;
+tfoot td {
+  padding: 2px 10px;
 }
 input,
 select,
 textarea {
   width: 100%;
-  padding: 10px;
+  padding: 5px;
   border: 1px solid #6666d6;
   border-radius: 4px;
   font-size: 16px;
   /* font-family: inherit; */
   /* background-color: #ecececfb; */
   margin: 0 auto;
+  box-sizing: border-box;
 }
-
-tbody tr:hover {
-  background-color: #0815c9;
-}
-
-
 
 input:focus,
 select:focus,
@@ -452,21 +515,16 @@ button:hover {
   background-color: rgb(15, 26, 54);
 }
 
-
-
-
-
-
 fieldset {
-  background-color: #43caa1;
+  /* background-color: #ffffff; */
   /* margin: 50px 0; */
   width: fit-content;
-  /* box-sizing: border-box; */
   border: 2px solid #2d64e5;
   margin: 40px auto;
+  border-radius: 20px;
 }
 .formulaire-conf {
-  background-color: #b7e3e8;
+  /* background-color: #b7e3e8; */
   padding: 25px 100px;
   /* display: block; */
 

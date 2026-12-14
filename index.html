@@ -12,7 +12,8 @@
   </head>
 
   <body>
-    <main>
+    <main id="cont-grid">
+
       <header>
         <div id="titre">
           <h1>Différente façon de crocheter selon le projet.</h1>
@@ -34,14 +35,14 @@
       <!-- SECTIONS -->
       <!-- ================================================================= -->
       <section id="intro" class="style-window">
-        <article id="artI" class="style-textcolor">
+        <div id="artI" class="style-textcolor">
           <h2>Introduction</h2>
           <p class="style-p">
             Le crochet est une activité créative et relaxante qui consiste à fabriquer des objets avec un fils et un crochet. On peut l'utiliser pour
             faire des vêtements, des accessoires, des décorations ou même des peluches. Le crochet est aussi une activité accessible à plusieurs
             niveaux, du débutant à l'expert.
           </p>
-        </article>
+        </div>
         <!-- --------------------------------------------------------------- -->
         <!-- <figure id="figintro">
           <img id="imgintro" src="images/tim-ee3.webp" alt="" />
@@ -55,27 +56,27 @@
           <figcaption id="figcaptimee">TIM-EE édité par Justin</figcaption>
         </figure> -->
         <!-- --------------------------------------------------------------- -->
-        <article id="artyoyu" class="style-textcolor">
+        <div id="artyoyu" class="style-textcolor">
           <h2>Façon d'enrouler le fil</h2>
           <p class="style-p">
             Selon le projet, on peut enrouler le fil de différentes façons autour du crochet. Ces gestes changent la manière de travailler et peut
             influencer la rapidité, la quantité de fils utilité et la finition du projet. Avec un peu de pratique, on apprend à faire le bon mouvement
             plus facilement. Cela aide également à obtenir un rendu plus régulier et plus propre.
           </p>
-        </article>
+        </div>
       </section>
       <!-- ----------------------------------------------------------------- -->
       <p id="back"><a href="#titre">Retour au début</a></p>
       <!-- ======================================================================= -->
       <div id="yuyo" class="style-window">
         <section id="yu">
-          <article id="artyu" class="style-textcolor">
+          <div id="artyu" class="style-textcolor">
             <h3>Jeté par-dessous</h3>
             <p class="style-p">
               Le jeté par-dessous consiste à faire passer le fil sous le crochet avant de tirer la boucle. Cela crée des mailles en forme de
               <strong> x</strong>. Cette méthode est souvent utilisée pour certains ouvrages précis, comme pour faire des amigurumis.
             </p>
-          </article>
+          </div>
           <!-- ----------------------------------------------------------------- -->
           <figure id="figyu">
             <img id="imgyu" src="images/yu1.webp" alt="" />
@@ -84,13 +85,13 @@
         </section>
         <!-- ======================================================================= -->
         <section id="yo">
-          <article id="artyo" class="style-textcolor">
+          <div id="artyo" class="style-textcolor">
             <h3>Jeté par-dessus</h3>
             <p class="style-p">
               Le jeté par-dessus est la façon la plus utilisée en crochet. Le fil passe au-dessus du crochet avant d'être tiré dans la boucle. Cela
               crée des mailles en forme de <strong> v</strong>. C'est une technique simple et efficace pour la plupart des projets.
             </p>
-          </article>
+          </div>
           <!-- ------------------------------------------------------------- -->
           <figure id="figyo">
             <img id="imgyo" src="images/yo1.webp" alt="" />
@@ -100,7 +101,7 @@
       </div>
       <!-- ======================================================================= -->
       <section id="amigurumi" class="style-window">
-        <article id="artami" class="style-textcolor">
+        <div id="artami" class="style-textcolor">
           <h3>Amigurumi</h3>
           <p class="style-p">
             Les amigurumis sont de petites peluches ou figurines réalisées au crochet. Cette technique consiste souvent à travailler en rond pour
@@ -109,12 +110,11 @@
             créer ses propres patrons et même de vendre ses créations. Chaque amigurumi peut être unique, ce qui rend cette activité encore plus
             intéressante et créative.
           </p>
-        </article>
+        </div>
         <!-- ------------------------------------------------------------- -->
       </section>
-
       <!-- ================================================================= -->
-
+    <section id="info">
       <table>
         <caption>
           Liste
@@ -194,31 +194,11 @@
           </tr>
         </tfoot>
       </table>
-      <!-- ======================================================================= -->
-      <!-- IMAGES -->
-      <!-- ======================================================================= -->
-      <section id="images">
-        <figure id="figyoyu">
-          <img id="timee" src="images/tim-ee-sticker.webp" alt="" />
-          <figcaption id="figcaptimee">TIM-EE édité par Justin (Accessoires non inclus)</figcaption>
-        </figure>
-
-        <figure id="figami">
-          <img id="imgami" src="images/dragon1.webp" alt="" />
-          <figcaption id="figcapami" class="style-figcap">Dragon fait par Léa-Rose</figcaption>
-        </figure>
-
-        <figure id="figintro">
-          <img id="imgintro" src="images/tim-ee3.webp" alt="" />
-          <figcaption id="figcapintro">TIM-EE fait et crée par Léa-Rose</figcaption>
-        </figure>
-      </section>
       <!-- ================================================================= -->
 
       <fieldset>
         <form action="#" method="post" class="formulaire-conf">
           <h3>Paiment</h3>
-          <!-- <p>Toutes les transactions sont </p> -->
           <div class="champ">
             <label for="numcarte">Numéro de carte :</label>
             <input
@@ -229,7 +209,6 @@
               pattern="[0-9]{4} [0-9]{4} [0-9]{4} [0-9]{4}"
               required
             />
-            <!-- <input type="number" id="numcarte" name="numcarte"   required /> -->
           </div>
 
           <div class="champ">
@@ -251,25 +230,28 @@
             <label for="courriel">Adresse courriel :</label>
             <input type="email" id="courriel" name="courriel" placeholder="amelie@exemple.ca" required />
           </div>
+    </section>
 
-          <!-- <div class="champ">
-            <label for="nbPlace">Nombre de place :</label>
-            <input type="number" id="nbPlace" name="nbPlace" value="1" required />
-          </div> -->
-          <!-- 
-          <div class="champ">
-            <label for="theme">Thème qui vous intéresse le plus :</label>
-            <select id="theme" name="theme">
-              <option value="construction">La construction des pyramides</option>
-              <option value="dieux+mythologie">Dieux et mythologie égyptienne</option>
-              <option value="dechiffrement">Le déchiffrement des hiéroglyphes</option>
-              <option value="reines">Les reines et femmes de pouvoir</option>
-            </select>
-          </div> -->
+      <!-- ======================================================================= -->
+      <!-- IMAGES -->
+      <!-- ======================================================================= -->
+      <section id="images">
+        <figure id="figyoyu">
+          <img id="timee" src="images/tim-ee-sticker.webp" alt="" />
+          <figcaption id="figcaptimee">TIM-EE édité par Justin (Accessoires non inclus)</figcaption>
+        </figure>
 
-          <button type="submit">Confirmer mon paiment</button>
-        </form>
-      </fieldset>
+        <figure id="figami">
+          <img id="imgami" src="images/dragon1.webp" alt="" />
+          <figcaption id="figcapami" class="style-figcap">Dragon fait par Léa-Rose</figcaption>
+        </figure>
+
+        <figure id="figintro">
+          <img id="imgintro" src="images/tim-ee3.webp" alt="" />
+          <figcaption id="figcapintro">TIM-EE fait et crée par Léa-Rose</figcaption>
+        </figure>
+      </section>
+      <!-- ================================================================= -->
 
       <!-- ================================================================= -->
       <!-- FOOTER -->
