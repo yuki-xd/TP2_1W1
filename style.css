@@ -30,9 +30,10 @@ main {
   max-width: 1920px;
   width: 80%;
 }
-h2{
+h2 {
   margin-bottom: 15px;
 }
+
 /* -------------------------------------------------------------------------- */
 /* INTRO */
 /* -------------------------------------------------------------------------- */
@@ -108,7 +109,6 @@ li {
 }
 #imgyu,
 #imgyo {
-  /* border-radius: 50%; */
   width: 100%;
 }
 
@@ -117,8 +117,10 @@ li {
   min-width: 300px;
   width: 300px;
   height: 300px;
-  /* border-radius: 50%; */
   overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
 }
 
 /* ========================================================================== */
@@ -203,6 +205,11 @@ header a:hover ion-icon {
 
 #divyoyu {
   grid-area: divyoyu;
+  padding: 30px 20px 30px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
 }
 
 #yu {
@@ -222,9 +229,17 @@ header a:hover ion-icon {
   background-color: var(--bg-color-1);
   border-radius: 50px;
   overflow: hidden;
+  margin-top: auto;
 }
 #amigurumi {
   grid-area: amigurumi;
+}
+#divami {
+  padding: 30px 20px 30px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
 }
 #info {
   grid-area: info;
