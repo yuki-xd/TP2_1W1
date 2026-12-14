@@ -7,27 +7,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Crochet</title>
     <link rel="stylesheet" href="style.css" />
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js" defer></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js" defer></script>
   </head>
 
   <body>
     <main id="cont-grid">
-
       <header>
         <div id="titre">
           <h1>Différente façon de crocheter selon le projet.</h1>
-          <img id="line" src="images/line.webp" alt="" />
+          <!-- <img id="line" src="images/line.webp" alt="" /> -->
+          <div id="header-line"></div>
         </div>
         <nav id="menu" class="style-text">
           <p><strong>Contenu</strong></p>
           <ol id="ol1">
-            <li><a href="#intro">Introduction</a></li>
-            <li><a href="#yoyu">Façons d'enrouler le fil autour du crochet</a></li>
-            <ol id="ol2">
-              <li><a href="#yuyo">Jeté par-dessous / Jeté par-dessus</a></li>
-            </ol>
-            <li><a href="#amigurumi">Amigurumi</a></li>
+            <li>
+              <a href="#intro">Introduction<ion-icon name="chevron-forward-outline"></ion-icon></a>
+            </li>
+            <li>
+              <a href="#yoyu">Façons d'enrouler le fil autour du crochet<ion-icon name="chevron-forward-outline"></ion-icon></a>
+            </li>
+            <li>
+              <a href="#yuyo">Jeté par-dessous / Jeté par-dessus<ion-icon name="chevron-forward-outline"></ion-icon></a>
+            </li>
+            <li>
+              <a href="#amigurumi">Amigurumi<ion-icon name="chevron-forward-outline"></ion-icon></a>
+            </li>
           </ol>
         </nav>
       </header>
@@ -50,55 +58,54 @@
         </figure> -->
       </section>
       <!-- ======================================================================= -->
-      <section id="yoyu" class="style-window">
-        <!-- <figure id="figyoyu">
+      <!-- <section id="yoyu" class="style-window"> -->
+      <!-- <figure id="figyoyu">
           <img id="imgtimee" src="images/tim-ee-sticker.webp" alt="" />
           <figcaption id="figcaptimee">TIM-EE édité par Justin</figcaption>
         </figure> -->
-        <!-- --------------------------------------------------------------- -->
-        <div id="artyoyu" class="style-textcolor">
-          <h2>Façon d'enrouler le fil</h2>
+      <!-- --------------------------------------------------------------- -->
+      <div id="artyoyu" class="style-textcolor">
+        <h2>Façon d'enrouler le fil</h2>
+        <p class="style-p">
+          Selon le projet, on peut enrouler le fil de différentes façons autour du crochet. Ces gestes changent la manière de travailler et peut
+          influencer la rapidité, la quantité de fils utilité et la finition du projet. Avec un peu de pratique, on apprend à faire le bon mouvement
+          plus facilement. Cela aide également à obtenir un rendu plus régulier et plus propre.
+        </p>
+      </div>
+      <!-- </section> -->
+      <!-- ----------------------------------------------------------------- -->
+      <!-- ======================================================================= -->
+      <!-- <div id="yuyo" class="style-window"> -->
+      <section id="yu">
+        <div id="artyu" class="style-textcolor">
+          <h3>Jeté par-dessous</h3>
           <p class="style-p">
-            Selon le projet, on peut enrouler le fil de différentes façons autour du crochet. Ces gestes changent la manière de travailler et peut
-            influencer la rapidité, la quantité de fils utilité et la finition du projet. Avec un peu de pratique, on apprend à faire le bon mouvement
-            plus facilement. Cela aide également à obtenir un rendu plus régulier et plus propre.
+            Le jeté par-dessous consiste à faire passer le fil sous le crochet avant de tirer la boucle. Cela crée des mailles en forme de
+            <strong> x</strong>. Cette méthode est souvent utilisée pour certains ouvrages précis, comme pour faire des amigurumis.
           </p>
         </div>
+        <!-- ----------------------------------------------------------------- -->
+        <figure id="figyu">
+          <img id="imgyu" src="images/yu1.webp" alt="" />
+          <!-- <figcaption class="style-figcap">YuCaption</figcaption> -->
+        </figure>
       </section>
-      <!-- ----------------------------------------------------------------- -->
-      <p id="back"><a href="#titre">Retour au début</a></p>
       <!-- ======================================================================= -->
-      <div id="yuyo" class="style-window">
-        <section id="yu">
-          <div id="artyu" class="style-textcolor">
-            <h3>Jeté par-dessous</h3>
-            <p class="style-p">
-              Le jeté par-dessous consiste à faire passer le fil sous le crochet avant de tirer la boucle. Cela crée des mailles en forme de
-              <strong> x</strong>. Cette méthode est souvent utilisée pour certains ouvrages précis, comme pour faire des amigurumis.
-            </p>
-          </div>
-          <!-- ----------------------------------------------------------------- -->
-          <figure id="figyu">
-            <img id="imgyu" src="images/yu1.webp" alt="" />
-            <!-- <figcaption class="style-figcap">YuCaption</figcaption> -->
-          </figure>
-        </section>
-        <!-- ======================================================================= -->
-        <section id="yo">
-          <div id="artyo" class="style-textcolor">
-            <h3>Jeté par-dessus</h3>
-            <p class="style-p">
-              Le jeté par-dessus est la façon la plus utilisée en crochet. Le fil passe au-dessus du crochet avant d'être tiré dans la boucle. Cela
-              crée des mailles en forme de <strong> v</strong>. C'est une technique simple et efficace pour la plupart des projets.
-            </p>
-          </div>
-          <!-- ------------------------------------------------------------- -->
-          <figure id="figyo">
-            <img id="imgyo" src="images/yo1.webp" alt="" />
-            <!-- <figcaption class="style-figcap">YoCaption</figcaption> -->
-          </figure>
-        </section>
-      </div>
+      <section id="yo">
+        <div id="artyo" class="style-textcolor">
+          <h3>Jeté par-dessus</h3>
+          <p class="style-p">
+            Le jeté par-dessus est la façon la plus utilisée en crochet. Le fil passe au-dessus du crochet avant d'être tiré dans la boucle. Cela crée
+            des mailles en forme de <strong> v</strong>. C'est une technique simple et efficace pour la plupart des projets.
+          </p>
+        </div>
+        <!-- ------------------------------------------------------------- -->
+        <figure id="figyo">
+          <img id="imgyo" src="images/yo1.webp" alt="" />
+          <!-- <figcaption class="style-figcap">YoCaption</figcaption> -->
+        </figure>
+      </section>
+      <!-- </div> -->
       <!-- ======================================================================= -->
       <section id="amigurumi" class="style-window">
         <div id="artami" class="style-textcolor">
@@ -114,90 +121,89 @@
         <!-- ------------------------------------------------------------- -->
       </section>
       <!-- ================================================================= -->
-    <section id="info">
-      <table>
-        <caption>
-          Liste
-        </caption>
+      <section id="info">
+        <table>
+          <caption>
+            Liste
+          </caption>
 
-        <thead>
-          <tr>
-            <td>Nom</td>
-            <td colspan="2">Grandeur</td>
-            <td>Prix</td>
-          </tr>
-        </thead>
+          <thead>
+            <tr>
+              <td>Nom</td>
+              <td colspan="2">Grandeur</td>
+              <td>Prix</td>
+            </tr>
+          </thead>
 
-        <tbody>
-          <tr>
-            <!-- <td rowspan="2">Ancien Empire</td> -->
-            <td>Tim-EE</td>
-            <td>N/A</td>
+          <tbody>
+            <tr>
+              <!-- <td rowspan="2">Ancien Empire</td> -->
+              <td>Tim-EE</td>
+              <td>N/A</td>
 
-            <td>~ 7cm, 9cm, 10cm</td>
-            <td>$</td>
-            <!-- <td>
+              <td>~ 7cm, 9cm, 10cm</td>
+              <td>1000$</td>
+              <!-- <td>
               <figure id="figyoyu">
                 <img id="imgtimee" src="images/tim-ee-sticker.webp" alt="" />
                 <figcaption id="figcaptimee">TIM-EE édité par Justin (Accessoires non inclus)</figcaption>
               </figure>
             </td> -->
-          </tr>
+            </tr>
 
-          <tr>
-            <!-- <td rowspan="3">Nouvel Empire</td> -->
-            <td rowspan="3">Dragon</td>
-            <td>Petit</td>
+            <tr>
+              <!-- <td rowspan="3">Nouvel Empire</td> -->
+              <td rowspan="3">Dragon</td>
+              <td>Petit</td>
 
-            <td>~ 7cm, 9cm, 10cm</td>
-            <td>$</td>
-            <!-- <td>
+              <td>~ 7cm, 9cm, 10cm</td>
+              <td>50$</td>
+              <!-- <td>
               <figure id="">
                 <img id="" src="" alt="" />
                 <figcaption id=""></figcaption>
               </figure>
             </td> -->
-          </tr>
+            </tr>
 
-          <tr>
-            <!-- <td>Tim-EE</td> -->
-            <td>Moyen</td>
+            <tr>
+              <!-- <td>Tim-EE</td> -->
+              <td>Moyen</td>
 
-            <td>~ 7cm, 9cm, 10cm</td>
-            <td>$</td>
-            <!-- <td>
+              <td>~ 7cm, 9cm, 10cm</td>
+              <td>75$</td>
+              <!-- <td>
               <figure id="">
                 <img id="" src="" alt="" />
                 <figcaption id=""></figcaption>
               </figure>
             </td> -->
-          </tr>
+            </tr>
 
-          <tr>
-            <!-- <td>Tim-EE</td> -->
-            <td>Grand</td>
+            <tr>
+              <!-- <td>Tim-EE</td> -->
+              <td>Grand</td>
 
-            <td>~ 7cm, 9cm, 10cm</td>
-            <td>$</td>
-            <!-- <td>
+              <td>~ 7cm, 9cm, 10cm</td>
+              <td>100$</td>
+              <!-- <td>
               <figure id="">
                 <img id="" src="" alt="" />
                 <figcaption id=""></figcaption>
               </figure>
             </td> -->
-          </tr>
-        </tbody>
+            </tr>
+          </tbody>
 
-        <tfoot>
-          <tr>
-            <td colspan="4">Crochets fait par Léa-Rose Limoges</td>
-          </tr>
-        </tfoot>
-      </table>
-      <!-- ================================================================= -->
+          <tfoot>
+            <tr>
+              <td colspan="4">Crochets fait par Léa-Rose Limoges</td>
+            </tr>
+          </tfoot>
+        </table>
+        <!-- ================================================================= -->
 
-      <fieldset>
-        <form action="#" method="post" class="formulaire-conf">
+        <form method="post" class="formulaire-conf">
           <h3>Paiment</h3>
           <div class="champ">
             <label for="numcarte">Numéro de carte :</label>
@@ -230,7 +236,8 @@
             <label for="courriel">Adresse courriel :</label>
             <input type="email" id="courriel" name="courriel" placeholder="amelie@exemple.ca" required />
           </div>
-    </section>
+        </form>
+      </section>
 
       <!-- ======================================================================= -->
       <!-- IMAGES -->
@@ -250,14 +257,26 @@
           <img id="imgintro" src="images/tim-ee3.webp" alt="" />
           <figcaption id="figcapintro">TIM-EE fait et crée par Léa-Rose</figcaption>
         </figure>
+
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/pstk98GCRgM?si=zN2HqNPB6zmdXKhm"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
       </section>
+
       <!-- ================================================================= -->
 
       <!-- ================================================================= -->
       <!-- FOOTER -->
       <!-- ================================================================= -->
       <footer class="style-window">
-        <a href="https://www.linkedin.com/in/justin-boissonneault-b4719443b/"> Collant de TIM-EE par Justin Boissonneault</a>
+        <a href="https://jboisso.ca" target="_blank"> Collant de TIM-EE par Justin Boissonneault</a>
         <p>Patron du dragon crée par @loopsandknotscrochet</p>
         <p>Léa-Rose Limoges ©2026</p>
       </footer>
