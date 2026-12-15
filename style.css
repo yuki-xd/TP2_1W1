@@ -195,6 +195,7 @@ header a:hover ion-icon {
   background-color: var(--bg-color-1);
   border-radius: 50px;
   overflow: hidden;
+  margin-left: 40px;
 }
 #yo {
   grid-area: yo;
@@ -204,7 +205,7 @@ header a:hover ion-icon {
   background-color: var(--bg-color-1);
   border-radius: 50px;
   overflow: hidden;
-  /* margin-top: auto; */
+  margin-left: 40px;
 }
 #amigurumi {
   grid-area: amigurumi;
@@ -233,7 +234,6 @@ header a:hover ion-icon {
   grid-area: images;
   width: 100%;
   height: auto;
-  width: fit-content;
 
   display: grid;
   grid-template-columns: 1.62fr 1fr 1fr;
@@ -460,22 +460,26 @@ footer a {
 #footersocial {
   color: var(--bg-color-1);
   font-size: 2rem;
-  margin: 10px;
+  margin: 5px;
   display: flex;
   flex-direction: row;
-  gap: 20px;
+  gap: 90px;
   align-items: center;
 }
-#footersocial:has(ion-icon:hover){
-  gap: 10px;
-  margin: 0;
+#footersocial ion-icon {
+  border-radius: 50%;
+  overflow: visible;
+  padding: 5px;
+}
 
+#footersocial:has(ion-icon:hover) {
+  /* gap: 75px; */
+  margin: 0;
 }
 #footersocial ion-icon:hover {
   color: var(--bg-color-3);
   /* filter: drop-shadow(0 0 3px var(--bg-color-1)); */
-  background-color:var(--bg-color-1);
+  background-color: var(--bg-color-1);
   border-radius: 50%;
   padding: 10px;
-
 }
